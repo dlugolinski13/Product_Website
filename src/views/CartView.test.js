@@ -31,6 +31,12 @@ describe('CartView', () => {
     token.value = 'tok';
   });
 
+  it('shows company contact info', () => {
+    const wrapper = mountView(pinia);
+    expect(wrapper.text()).toContain('5777 Brookside Rd, Independence, OH 44131');
+    expect(wrapper.text()).toContain('321-591-0093');
+  });
+
   it('shows empty state when cart is empty', () => {
     const wrapper = mountView(pinia);
     expect(wrapper.text()).toContain('Your cart is empty.');

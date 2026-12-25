@@ -29,6 +29,7 @@ async function sendOrder() {
 <template>
   <section>
     <h1>Cart</h1>
+    <p class="contact-info">5777 Brookside Rd, Independence, OH 44131 &bull; 321-591-0093</p>
     <p v-if="cart.items.length === 0">Your cart is empty.</p>
     <template v-else>
       <ul class="cart-list">
