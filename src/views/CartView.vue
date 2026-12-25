@@ -68,4 +68,5 @@ async function sendOrder() {
   border-radius: 4px;
   flex-shrink: 0;
 }
+
 </style>
