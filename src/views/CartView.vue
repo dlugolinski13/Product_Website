@@ -51,11 +51,6 @@ async function sendOrder() {
         {{ sending ? 'Sending…' : 'Send Order' }}
       </button>
     </template>
-    <footer class="company-contact">
-      <span>5777 Brookside Rd, Independence OH 44131</span>
-      <span class="contact-sep">&bull;</span>
-      <span>321-591-0093</span>
-    </footer>
   </section>
 </template>
 
@@ -74,13 +69,4 @@ async function sendOrder() {
   flex-shrink: 0;
 }
 
-.company-contact {
-  margin-top: 2rem;
-  font-size: 0.875rem;
-  color: #666;
-}
-
-.contact-sep {
-  margin: 0 0.4rem;
-}
 </style>
