@@ -120,6 +120,14 @@ describe('CartView', () => {
     expect(wrapper.find('.cart-item-thumbnail').exists()).toBe(false);
   });
 
+  it('displays company address and phone number', () => {
+    const wrapper = mountView(pinia);
+    const contact = wrapper.find('.company-contact');
+    expect(contact.exists()).toBe(true);
+    expect(contact.text()).toContain('5777 Brookside Rd, Independence OH 44131');
+    expect(contact.text()).toContain('321-591-0093');
+  });
+
   it('shows an error and keeps cart intact when the order fails', async () => {
     createOrder.mockRejectedValue(new Error('server error'));
     const cart = useCartStore();
